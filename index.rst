@@ -21,5 +21,5 @@ Links
 -----
 
 - Generator: https://checkoutreceipt.com
-- Target receipts: https://checkoutreceipt.com/receipt-generator/target-receipt
-- Walmart receipts: https://checkoutreceipt.com/receipt-generator/walmart-receipt
+- Target receipts: https://www.checkoutreceipt.com/target-receipt-generator
+- Walmart receipts: https://www.checkoutreceipt.com/walmart-receipt-generator
